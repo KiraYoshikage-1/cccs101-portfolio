@@ -10,11 +10,11 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header>
-    <div style="max-width: var(--max-width); margin: 0 auto; padding: var(--space-md);">
-      <h1 style="margin: 0 0 0.75rem 0;">Rehuel Cilocilo</h1>
-      <nav aria-label="Main navigation" style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+    <div class="container">
+      <a class="site-logo" href="index.html">Rehuel Cilocilo</a>
+      <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="about.html" aria-current="page">About</a>
+        <a href="about.html" class="active" aria-current="page">About</a>
         <a href="projects.html">Projects</a>
         <a href="domains.html">Domains</a>
         <a href="reflections.html">Reflections</a>
@@ -23,55 +23,72 @@
     </div>
   </header>
 
-  <main id="main-content" style="max-width: var(--max-width); margin: 0 auto; padding: var(--space-lg) var(--space-md);">
-    <section class="card" style="margin-bottom: var(--space-md);">
-      <h2>About Me</h2>
-      <p>
-        Hi, I'm <strong>Rehuel Cilocilo</strong>, a <strong>BSCS 1B</strong> student from
-        <strong>Baao, Camarines Sur</strong>. I'm a little introverted at first, but friendly
-        and very open-minded once you get to know me—especially with the friends I trust.
-      </p>
-      <p>
-        Outside of class, I enjoy FPS games, creative projects, and solving puzzles and
-        mysteries. I'm especially interested in game development and learning how coding
-        brings interactive games to life. My favorite color combination is
-        <strong>black and white</strong> for its clean, minimalist look.
-      </p>
+  <main id="main-content" class="container">
+    <h1>About Me</h1>
+
+    <section class="card section-block profile-layout">
+      <img
+        class="profile-avatar"
+        src="assets/images/profile-avatar.jpg"
+        alt="Profile avatar of Rehuel Cilocilo"
+        width="160"
+        height="160"
+      >
+      <div>
+        <h2>Hello, I'm Rehuel</h2>
+        <p>
+          I'm a <strong>BSCS 1B</strong> student from <strong>Baao, Camarines Sur</strong>.
+          I'm a little introverted at first, but friendly and very open-minded once you get to know me—especially
+          with the friends I trust.
+        </p>
+        <p>
+          Outside of class, I enjoy FPS games, creative projects, and solving puzzles and mysteries.
+          I'm especially interested in game development and learning how coding brings interactive games to life.
+        </p>
+      </div>
     </section>
 
-    <section class="card">
-      <h3>Quick Profile</h3>
-      <div class="table-wrap">
-        <table>
-          <tbody>
-            <tr>
-              <th>Program &amp; Section</th>
-              <td>BSCS 1B</td>
-            </tr>
-            <tr>
-              <th>Location</th>
-              <td>Baao, Camarines Sur</td>
-            </tr>
-            <tr>
-              <th>Strengths</th>
-              <td>FPS games, creativity, puzzle &amp; mystery solving</td>
-            </tr>
-            <tr>
-              <th>Career Interest</th>
-              <td>Game development and programming</td>
-            </tr>
-            <tr>
-              <th>GitHub</th>
-              <td><a href="https://github.com/KiraYoshikage-1" target="_blank" rel="noopener noreferrer" style="color: var(--ink);">@KiraYoshikage-1</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+    <div class="grid-2">
+      <section class="card">
+        <h2>Profile Details</h2>
+        <dl class="profile-details">
+          <dt>Program</dt>
+          <dd>Bachelor of Science in Computer Science (BSCS)</dd>
+          <dt>Year and Section</dt>
+          <dd>1st Year — BSCS 1B</dd>
+          <dt>Hometown</dt>
+          <dd>Baao, Camarines Sur</dd>
+          <dt>Interests</dt>
+          <dd>Game development, FPS games, puzzles, and mysteries</dd>
+        </dl>
+      </section>
+
+      <aside class="card">
+        <h2>Goals &amp; Quick Facts</h2>
+        <ul>
+          <li>Build clean, accessible, minimalist monochrome websites</li>
+          <li>Strengthen core programming and problem-solving skills</li>
+          <li>Create my first playable puzzle or FPS prototype</li>
+          <li>Explore GitHub: <a href="https://github.com/KiraYoshikage-1" target="_blank" rel="noopener noreferrer">@KiraYoshikage-1</a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <section class="card section-block">
+      <h2>Skills</h2>
+      <ul>
+        <li>Semantic HTML5 &amp; responsive CSS layouts</li>
+        <li>Algorithm design and flowcharting</li>
+        <li>Binary and two's complement number representation</li>
+        <li>Version control with Git and GitHub</li>
+      </ul>
     </section>
   </main>
 
-  <footer style="max-width: var(--max-width); margin: 0 auto; padding: var(--space-md); border-top: 1px solid var(--border); color: var(--ink-muted); text-align: center;">
-    <p>&copy; 2026 Rehuel Cilocilo &bull; BSCS 1B &bull; CCCS 101 E-Portfolio</p>
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Rehuel Cilocilo &bull; BSCS 1B &bull; CCCS 101 E-Portfolio</p>
+    </div>
   </footer>
 </body>
 </html>
